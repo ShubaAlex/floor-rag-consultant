@@ -1,0 +1,5 @@
+.env
+raw/
+data/
+.ipynb_checkpoints/
+__pycache__/
